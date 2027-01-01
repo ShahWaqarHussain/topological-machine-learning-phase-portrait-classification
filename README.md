@@ -16,25 +16,6 @@
 
 **Title:** Topological Machine Learning Framework for Phase Portrait Classification of Nonlinear Dynamical Systems
 
-**Authors:**
-
-- Syeda Irfa Fatima
-- Waqar Hussain Shah
-- Hasan Raza Mirza
-- Cinthia Guadalupe Mata Ramírez
-- Juan Hugo García López
-- Héctor Eduardo Gilardi-Velázquez
-- Rider Jaimes Reátegui
-- Guillermo Huerta-Cuellar
-
-**Affiliations:**
-
-1. Department of Computing, Riphah International University, Islamabad, Pakistan.
-2. Centro Universitario de los Lagos, Universidad de Guadalajara, Lagos de Moreno, Mexico.
-3. Facultad de Ingeniería, Universidad Panamericana, Aguascalientes, Mexico.
-
-**Publication details:**
-
 - **Journal:** Mathematics
 - **Year:** 2026
 - **Volume:** 14
@@ -42,10 +23,6 @@
 - **Article number:** 1939
 - **Publication date:** 2 June 2026
 - **DOI:** [10.3390/math14111939](https://doi.org/10.3390/math14111939)
-- **Article:** [Read the full publication on MDPI](https://www.mdpi.com/2227-7393/14/11/1939)
-- **Special Issue:** Mathematical Modelling of Nonlinear Dynamical Systems, 2nd Edition.
-
----
 
 ## Graphical Overview
 
