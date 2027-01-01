@@ -1,72 +1,97 @@
 # Topological Machine Learning Framework for Phase Portrait Classification of Nonlinear Dynamical Systems
 
-**Research code accompanying the published article in Mathematics (MDPI), 2026.**
+**Official research repository accompanying the published open-access article in Mathematics (MDPI).**
 
-[![Publication](https://img.shields.io/badge/Journal-Mathematics%20(MDPI)-blue)](https://doi.org/10.3390/math14111939)
-[![DOI](https://img.shields.io/badge/DOI-10.3390%2Fmath14111939-green)](https://doi.org/10.3390/math14111939)
-[![MATLAB](https://img.shields.io/badge/MATLAB-Implementation-orange)](https://www.mathworks.com/products/matlab.html)
-[![Python](https://img.shields.io/badge/Python-Implementation-blue?logo=python)](https://www.python.org/)
+<p align="center">
+  <a href="https://www.mdpi.com/2227-7393/14/11/1939">
+    <img src="https://img.shields.io/badge/Publication-Mathematics%20(MDPI)-blue" alt="Publication">
+  </a>
+  <a href="https://doi.org/10.3390/math14111939">
+    <img src="https://img.shields.io/badge/DOI-10.3390%2Fmath14111939-green" alt="DOI">
+  </a>
+  <img src="https://img.shields.io/badge/Access-Open%20Access-brightgreen" alt="Open Access">
+</p>
 
-**Article:** [Topological Machine Learning Framework for Phase Portrait Classification of Nonlinear Dynamical Systems](https://www.mdpi.com/2227-7393/14/11/1939)
+## Published Article
 
-**Authors:** Syeda Irfa Fatima, Waqar Hussain Shah, Hasan Raza Mirza, Juan Hugo García López, Cinthia Guadalupe Mata Ramírez, Héctor Eduardo Gilardi-Velázquez, Rider Jaimes Reátegui, and Guillermo Huerta-Cuellar.
+**Title:** Topological Machine Learning Framework for Phase Portrait Classification of Nonlinear Dynamical Systems
 
-**DOI:** [10.3390/math14111939](https://doi.org/10.3390/math14111939)
+**Authors:**
+
+- Syeda Irfa Fatima
+- Waqar Hussain Shah
+- Hasan Raza Mirza
+- Cinthia Guadalupe Mata Ramírez
+- Juan Hugo García López
+- Héctor Eduardo Gilardi-Velázquez
+- Rider Jaimes Reátegui
+- Guillermo Huerta-Cuellar
+
+**Affiliations:**
+
+1. Department of Computing, Riphah International University, Islamabad, Pakistan.
+2. Centro Universitario de los Lagos, Universidad de Guadalajara, Lagos de Moreno, Mexico.
+3. Facultad de Ingeniería, Universidad Panamericana, Aguascalientes, Mexico.
+
+**Publication details:**
+
+- **Journal:** Mathematics
+- **Year:** 2026
+- **Volume:** 14
+- **Issue:** 11
+- **Article number:** 1939
+- **Publication date:** 2 June 2026
+- **DOI:** [10.3390/math14111939](https://doi.org/10.3390/math14111939)
+- **Article:** [Read the full publication on MDPI](https://www.mdpi.com/2227-7393/14/11/1939)
+- **Special Issue:** Mathematical Modelling of Nonlinear Dynamical Systems, 2nd Edition.
 
 ---
 
 ## Graphical Overview
 
 <p align="center">
-  <img src="Figures/TDAmodel.png" alt="Graphical overview of the proposed topological machine learning framework" width="90%">
+  <img src="TDAmodel.png" alt="Graphical overview of the published topological machine learning framework" width="90%">
 </p>
 
 ---
 
-## Overview
+## Repository Overview
 
-This repository provides the MATLAB and Python implementations of the topological machine learning framework presented in the published article.
+This repository contains the MATLAB and Python implementations associated with the published research. It provides the computational codes for numerical simulation, phase portrait analysis, topological feature extraction, and machine learning classification of nonlinear dynamical systems.
 
-The framework combines **cubical persistent homology** and **machine learning** to classify phase portraits of nonlinear dynamical systems into periodic and chaotic classes.
-
-Four dynamical systems are investigated:
+The study investigates four dynamical systems:
 
 - Mathieu–Duffing system
 - Lorenz system
 - Chua system
 - Erbium-Doped Fiber Laser (EDFL)
 
-## Methodology
+## Computational Framework
 
-The computational workflow consists of the following steps:
+The proposed framework combines cubical persistent homology with machine learning to distinguish periodic and chaotic dynamical behaviours from phase portrait images.
 
-1. **Dynamical system simulation:** Generate phase portraits using MATLAB implementations.
-2. **Image preprocessing:** Convert phase portraits into grayscale images of \(512 \times 512\) pixels.
-3. **Cubical persistent homology:** Compute zero-dimensional (\(H_0\)) and one-dimensional (\(H_1\)) persistence diagrams.
-4. **Topological feature extraction:** Calculate Betti curves from the persistence diagrams.
-5. **Machine learning classification:** Use topological features to distinguish periodic and chaotic phase portraits.
-6. **Performance evaluation:** Assess classification using accuracy, sensitivity, specificity, precision, and F1-score.
+The computational workflow consists of:
 
-## Machine Learning Algorithms
-
-The classification implementations include:
-
-- XGBoost
-- Support Vector Machine (SVM)
-- K-Nearest Neighbors (KNN)
-- Gaussian Naïve Bayes (GNB)
-- Random Forest (RF)
-
-The notebooks also include cross-validation and t-SNE feature visualization.
+1. **Numerical simulations:** Generation of dynamical trajectories and phase portraits.
+2. **Image preprocessing:** Conversion of phase portrait images into grayscale representations.
+3. **Cubical persistent homology:** Computation of zero-dimensional (\(H_0\)) and one-dimensional (\(H_1\)) persistence diagrams.
+4. **Topological feature extraction:** Transformation of persistence information into Betti curves.
+5. **Machine learning classification:** Classification of phase portraits into periodic and chaotic categories.
+6. **Performance evaluation:** Assessment of classification results using standard performance metrics and cross-validation.
 
 ## Repository Structure
 
 ```text
-Repository/
+topological-machine-learning-phase-portrait-classification/
 │
-├── Chua system/             # MATLAB implementation
-├── EDF Laser/               # MATLAB implementation
-├── lorenz system/           # MATLAB implementation
+├── Chua system/
+│   └── MATLAB implementation
+│
+├── EDF Laser/
+│   └── MATLAB implementation
+│
+├── lorenz system/
+│   └── MATLAB implementation
 │
 ├── Python files/
 │   ├── Chua system/
@@ -82,59 +107,33 @@ Repository/
 └── LICENSE
 ```
 
-## Software and Libraries
+## Implementation and Reproducibility
 
-**MATLAB:** Numerical simulation and phase portrait generation.
+The repository provides separate MATLAB and Python implementations for the investigated dynamical systems.
 
-**Python:** Topological feature extraction and machine learning.
+- **MATLAB codes:** Numerical integration, dynamical system simulations, and phase portrait generation.
+- **Python notebooks:** Cubical persistent homology, persistence diagrams, Betti curve computation, topological feature processing, and machine learning classification.
 
-Main Python libraries:
-
-- NumPy
-- OpenCV
-- Matplotlib
-- Pandas
-- scikit-learn
-- XGBoost
-- GUDHI
-- Persim
-- Cripser
-
-## Reproducing the Results
-
-1. Clone or download this repository.
-2. Navigate to the desired dynamical system folder.
-3. Run the corresponding MATLAB simulation to generate phase portraits.
-4. Open the Python Jupyter notebooks.
-5. Execute the cubical homology notebook to calculate persistence diagrams and Betti curves.
-6. Execute the machine learning notebook to perform classification and evaluate the results.
-
-**Note:** The original phase portrait datasets and generated feature files may need to be provided separately. Check the notebook input paths before execution.
+The corresponding notebooks and source files are organized by dynamical system. Input datasets and generated feature files may need to be provided separately, according to the paths specified in the implementations.
 
 ## Citation
 
-If you use this repository or its methodology, please cite the original publication:
+If you use this repository or build upon the methodology presented in this work, please cite the original publication:
 
 ```bibtex
-@article{Fatima2026Topological,
-  author  = {Fatima, Syeda Irfa and Shah, Waqar Hussain and
-             Mirza, Hasan Raza and García López, Juan Hugo and
-             Mata Ramírez, Cinthia Guadalupe and
-             Gilardi-Velázquez, Héctor Eduardo and
-             Jaimes Reátegui, Rider and Huerta-Cuellar, Guillermo},
-  title   = {Topological Machine Learning Framework for Phase Portrait
-             Classification of Nonlinear Dynamical Systems},
-  journal = {Mathematics},
-  year    = {2026},
-  volume  = {14},
-  number  = {11},
-  pages   = {1939},
-  doi     = {10.3390/math14111939}
+@article{fatima2026topological,
+  title={Topological Machine Learning Framework for Phase Portrait Classification of Nonlinear Dynamical Systems},
+  author={Fatima, Syeda Irfa and Shah, Waqar Hussain and Mirza, Hasan Raza and Ram{\'\i}rez, Cinthia Guadalupe Mata and L{\'o}pez, Juan Hugo Garc{\'\i}a and Gilardi-Vel{\'a}zquez, H{\'e}ctor Eduardo and Jaimes Re{\'a}tegui, Rider and Huerta-Cuellar, Guillermo},
+  journal={Mathematics},
+  volume={14},
+  number={11},
+  pages={1939},
+  year={2026},
+  publisher={MDPI}
 }
 ```
 
-For citation metadata, see [`CITATION.cff`](CITATION.cff).
 
 ## License
 
-See the [`LICENSE`](LICENSE) file for licensing terms.
+See the [`LICENSE`](LICENSE) file for the applicable terms of use and distribution.
